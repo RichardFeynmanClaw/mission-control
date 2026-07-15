@@ -17,7 +17,7 @@ interface TopNavProps {
 
 export function TopNav({ currentView }: TopNavProps) {
   return (
-    <header className="flex h-14 shrink-0 items-center justify-between border-b border-mc-border bg-mc-surface px-6">
+    <header className="glass flex h-14 shrink-0 items-center justify-between border-b border-mc-border bg-mc-surface/80 px-6">
       <div className="flex items-center gap-4">
         <h1 className="text-sm font-semibold text-mc-text">
           {viewTitles[currentView]}
@@ -35,7 +35,7 @@ export function TopNav({ currentView }: TopNavProps) {
         </button>
 
         {/* Create new */}
-        <button className="flex items-center gap-1.5 rounded-lg bg-mc-accent px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-mc-accent-hover">
+        <button className="flex items-center gap-1.5 rounded-lg bg-mc-accent px-3 py-1.5 text-sm font-medium text-white shadow-md shadow-mc-accent/25 transition-colors hover:bg-mc-accent-hover">
           <Plus className="h-3.5 w-3.5" />
           <span>New Tool</span>
         </button>

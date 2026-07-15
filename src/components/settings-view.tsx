@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Save, Globe, Bell, Shield, Database, Palette } from "lucide-react";
+import { Save, Globe, Bell, Shield, Database } from "lucide-react";
 
 function SettingSection({
   title,
@@ -127,7 +127,7 @@ export function SettingsView() {
       </SettingSection>
 
       <div className="flex justify-end">
-        <button className="flex items-center gap-2 rounded-lg bg-mc-accent px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-mc-accent-hover">
+        <button className="flex items-center gap-2 rounded-lg bg-mc-accent px-4 py-2 text-sm font-medium text-white shadow-md shadow-mc-accent/25 transition-colors hover:bg-mc-accent-hover">
           <Save className="h-4 w-4" />
           Save Changes
         </button>

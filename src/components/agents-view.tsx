@@ -73,17 +73,17 @@ const statusStyles = {
   running: {
     dot: "bg-mc-success animate-pulse",
     label: "Running",
-    text: "text-mc-success",
+    pill: "border-mc-success/25 bg-mc-success/10 text-mc-success",
   },
   idle: {
     dot: "bg-mc-text-tertiary",
     label: "Idle",
-    text: "text-mc-text-tertiary",
+    pill: "border-mc-border bg-mc-elevated/60 text-mc-text-tertiary",
   },
   scheduled: {
     dot: "bg-mc-accent",
     label: "Scheduled",
-    text: "text-mc-accent",
+    pill: "border-mc-accent/25 bg-mc-accent/10 text-mc-accent",
   },
 };
 
@@ -115,9 +115,11 @@ export function AgentsView() {
                     <h3 className="text-sm font-medium text-mc-text">
                       {agent.name}
                     </h3>
-                    <span className="flex items-center gap-1.5 text-xs">
+                    <span
+                      className={`flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-2xs font-medium ${style.pill}`}
+                    >
                       <span className={`h-1.5 w-1.5 rounded-full ${style.dot}`} />
-                      <span className={style.text}>{style.label}</span>
+                      {style.label}
                     </span>
                   </div>
                   <p className="mt-0.5 text-xs text-mc-text-tertiary truncate">
@@ -165,7 +167,7 @@ export function AgentsView() {
             <Zap className="h-4 w-4" />
             <span className="text-xs font-medium">Total Executions</span>
           </div>
-          <p className="mt-2 text-2xl font-semibold text-mc-text">3,847</p>
+          <p className="mt-2 text-2xl font-semibold tracking-tight text-mc-text tabular-nums">3,847</p>
           <p className="mt-1 text-xs text-mc-text-tertiary">Last 30 days</p>
         </div>
         <div className="rounded-xl border border-mc-border bg-mc-surface p-5">
@@ -173,7 +175,7 @@ export function AgentsView() {
             <CheckCircle2 className="h-4 w-4" />
             <span className="text-xs font-medium">Success Rate</span>
           </div>
-          <p className="mt-2 text-2xl font-semibold text-mc-success">96.2%</p>
+          <p className="mt-2 text-2xl font-semibold tracking-tight text-mc-success tabular-nums">96.2%</p>
           <p className="mt-1 text-xs text-mc-text-tertiary">Avg across all agents</p>
         </div>
         <div className="rounded-xl border border-mc-border bg-mc-surface p-5">
@@ -181,7 +183,7 @@ export function AgentsView() {
             <Clock className="h-4 w-4" />
             <span className="text-xs font-medium">Avg Duration</span>
           </div>
-          <p className="mt-2 text-2xl font-semibold text-mc-text">4.2s</p>
+          <p className="mt-2 text-2xl font-semibold tracking-tight text-mc-text tabular-nums">4.2s</p>
           <p className="mt-1 text-xs text-mc-text-tertiary">Per execution</p>
         </div>
       </div>

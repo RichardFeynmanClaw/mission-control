@@ -28,7 +28,7 @@ function StatCard({
   trend?: "up" | "down" | "neutral";
 }) {
   return (
-    <div className="group rounded-xl border border-mc-border bg-mc-surface p-5 transition-all hover:border-mc-border-hover">
+    <div className="group rounded-xl border border-mc-border bg-mc-surface p-5 shadow-sm shadow-black/20 transition-all hover:border-mc-border-hover hover:shadow-lg hover:shadow-black/30">
       <div className="flex items-start justify-between">
         <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-mc-accent-subtle">
           <Icon className="h-4 w-4 text-mc-accent" />
@@ -49,7 +49,9 @@ function StatCard({
         )}
       </div>
       <div className="mt-4">
-        <p className="text-2xl font-semibold text-mc-text">{value}</p>
+        <p className="text-[1.75rem] font-semibold tracking-tight text-mc-text tabular-nums">
+          {value}
+        </p>
         <p className="mt-1 text-sm text-mc-text-tertiary">{label}</p>
       </div>
     </div>

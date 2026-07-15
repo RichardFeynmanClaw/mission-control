@@ -8,7 +8,6 @@ import {
   MoreHorizontal,
   Plus,
   Search,
-  Filter,
   CheckCircle2,
   AlertCircle,
   Clock,
@@ -85,19 +84,19 @@ const statusConfig = {
   active: {
     icon: CheckCircle2,
     color: "text-mc-success",
-    bg: "bg-mc-success/10",
+    bg: "border-mc-success/25 bg-mc-success/10",
     label: "Active",
   },
   paused: {
     icon: Clock,
     color: "text-mc-warning",
-    bg: "bg-mc-warning/10",
+    bg: "border-mc-warning/25 bg-mc-warning/10",
     label: "Paused",
   },
   error: {
     icon: AlertCircle,
     color: "text-mc-danger",
-    bg: "bg-mc-danger/10",
+    bg: "border-mc-danger/25 bg-mc-danger/10",
     label: "Error",
   },
 };
@@ -148,7 +147,7 @@ export function ToolsView() {
             ))}
           </div>
         </div>
-        <button className="flex items-center gap-1.5 rounded-lg bg-mc-accent px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-mc-accent-hover">
+        <button className="flex items-center gap-1.5 rounded-lg bg-mc-accent px-3 py-1.5 text-sm font-medium text-white shadow-md shadow-mc-accent/25 transition-colors hover:bg-mc-accent-hover">
           <Plus className="h-3.5 w-3.5" />
           New Tool
         </button>
@@ -162,7 +161,7 @@ export function ToolsView() {
           return (
             <div
               key={tool.id}
-              className="group rounded-xl border border-mc-border bg-mc-surface p-5 transition-all hover:border-mc-border-hover"
+              className="group rounded-xl border border-mc-border bg-mc-surface p-5 shadow-sm shadow-black/20 transition-all hover:border-mc-border-hover hover:shadow-lg hover:shadow-black/30"
             >
               <div className="flex items-start justify-between">
                 <div className="flex items-center gap-3">
@@ -188,7 +187,7 @@ export function ToolsView() {
               </p>
 
               <div className="mt-4 flex items-center justify-between">
-                <div className={`flex items-center gap-1.5 rounded-full px-2 py-0.5 text-xs font-medium ${status.bg} ${status.color}`}>
+                <div className={`flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-2xs font-medium ${status.bg} ${status.color}`}>
                   <StatusIcon className="h-3 w-3" />
                   {status.label}
                 </div>

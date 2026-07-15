@@ -1,14 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import {
-  CheckCircle2,
-  AlertCircle,
-  Timer,
-  Info,
-  Filter,
-  Search,
-} from "lucide-react";
+import { CheckCircle2, AlertCircle, Info, Search } from "lucide-react";
 
 interface LogEntry {
   id: string;
@@ -84,11 +77,11 @@ export function LogsView() {
       <div className="rounded-xl border border-mc-border bg-mc-surface overflow-hidden">
         <table className="w-full">
           <thead>
-            <tr className="border-b border-mc-border text-left">
-              <th className="px-5 py-3 text-xs font-medium text-mc-text-tertiary w-8"></th>
-              <th className="px-5 py-3 text-xs font-medium text-mc-text-tertiary">Time</th>
-              <th className="px-5 py-3 text-xs font-medium text-mc-text-tertiary">Source</th>
-              <th className="px-5 py-3 text-xs font-medium text-mc-text-tertiary">Message</th>
+            <tr className="border-b border-mc-border bg-mc-elevated/40 text-left">
+              <th className="w-8 px-5 py-3 text-2xs font-medium uppercase tracking-wider text-mc-text-tertiary"></th>
+              <th className="px-5 py-3 text-2xs font-medium uppercase tracking-wider text-mc-text-tertiary">Time</th>
+              <th className="px-5 py-3 text-2xs font-medium uppercase tracking-wider text-mc-text-tertiary">Source</th>
+              <th className="px-5 py-3 text-2xs font-medium uppercase tracking-wider text-mc-text-tertiary">Message</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-mc-border">
